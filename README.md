@@ -62,6 +62,16 @@ A menu-driven program that handles invalid inputs and errors to prevent the appl
 
 **File:** `set 1/p4/p4_exceptions.py`
 
+
+## Set 2 Activities
+
+| Activity | Description |
+|---|---|
+| P5 - Student Information File System | File handling and exception handling |
+| P6 - Recursion Toolkit | Recursive functions and base cases |
+| P7 - Student Management System | Classes, objects, and methods |
+| P8 - Inheritance and Polymorphism | Inheritance and method overriding |
+
 ## Project Structure
 
 ```text
