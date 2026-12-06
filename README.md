@@ -77,27 +77,20 @@ A menu-driven program that handles invalid inputs and errors to prevent the appl
 ```text
 Elec-4-Python/
 │
-├── README.md
-├── .gitignore
+├── set 1/
+│   ├── p1_grade_calculator/
+│   ├── p2_student_utils/
+│   ├── p3_record_manager/
+│   └── p4_exceptions/
 │
-└── set 1/
-    ├── README.md
-    ├── p1/
-    │   ├── p1_grade_calculator.py
-    │   └── screenshots/
-    │
-    ├── p2/
-    │   ├── p2_main.py
-    │   ├── student_utils.py
-    │   └── screenshots/
-    │
-    ├── p3/
-    │   ├── p3_record_manager.py
-    │   └── screenshots/
-    │
-    └── p4/
-        ├── p4_exceptions.py
-        └── screenshots/
+├── set 2/
+│   ├── p5_file_system/
+│   ├── p6_recursion/
+│   ├── p7_student_management/
+│   └── p8_inheritance/
+│
+├── README.md
+└── .gitignore
 
 ```
 
